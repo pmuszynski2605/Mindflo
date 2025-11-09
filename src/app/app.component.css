@@ -1,0 +1,1751 @@
+*{
+    margin: 0;
+    padding: 0;
+    
+}
+.container{
+    width:100%;
+    margin: 0;
+    padding: 0;
+    background: transparent;
+    box-sizing: border-box;
+}
+
+body, html {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden; /* Ukryj poziomy pasek przewijania */
+  }
+
+.header{
+    display: flex;
+    padding: var(--sds-size-space-400) var(--sds-size-space-200);
+    border-radius: var(--sds-size-radius-200);
+    height: 55px;
+    opacity: var(--sds-size-stroke-border);
+    position: fixed;
+    top:0;
+    left: 0;
+    background: #00012A;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 58px;
+    flex: 1 0 0;
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+    box-sizing: border-box;
+}
+
+.nav-links{
+    right:0px;
+    position: absolute;
+    display: flex;
+    width: 493px;
+    padding: 0px var(--sds-size-space-400);
+    opacity: var(--sds-size-stroke-border);
+    justify-content: flex-end;
+    align-items: center;
+    gap:30px
+}
+
+.nav-link{
+    display: flex;
+    width: auto;
+    height: 30px;
+    justify-content: center;
+    align-items: center;
+    gap: var(--sds-size-space-200);
+
+    flex-shrink: 0;
+    align-self: stretch;
+}
+
+.nav-label{
+    color: #EEE;
+    font-family: "Albert Sans";
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 160%; /* 19.2px */
+    cursor: pointer;
+
+}
+.nav-button{
+    
+    display: flex;
+    padding-left: 24px;
+    padding-right: 24px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    background-color: transparent;
+    align-items: center;
+    gap: 20px;
+    align-self: stretch;
+    border-radius: 8px;
+    cursor: pointer;
+    border: 1px solid #FFF;
+    color: #fff;
+    opacity: var(--sds-size-stroke-border);
+}
+.logo{
+    position: absolute;
+    top: 7px;
+    left:1%;
+    width: 64px;
+    height: 36px;
+    cursor: pointer;
+}
+
+.menu{
+    position: absolute;
+    top: 12px;
+    right:1%;
+    display: none;
+    cursor: pointer;
+}
+
+.main{
+    width: 100%;
+    background: url('/assets/img11.png');
+    height: 100vh;            /* Ustawia wysokość na 100% wysokości widoku (viewportu) */
+    
+    background-size: cover;   /* Dopasowuje rozmiar obrazu tak, aby pokrywał całą szerokość i wysokość div */
+    background-position: center;  /* Centruje obraz w divie */
+    background-repeat: no-repeat; /* Zapobiega powtarzaniu się obrazu */
+    margin-bottom: -10px;
+}
+
+.main2{
+    width: 100%;
+    
+    height: 100vh;            /* Ustawia wysokość na 100% wysokości widoku (viewportu) */
+    float: left;
+    background-size: cover;   /* Dopasowuje rozmiar obrazu tak, aby pokrywał całą szerokość i wysokość div */
+    background-position: center;  /* Centruje obraz w divie */
+    background-repeat: no-repeat; /* Zapobiega powtarzaniu się obrazu */
+}
+.main3{
+    width: 100%;
+    
+    height: 100vh;            /* Ustawia wysokość na 100% wysokości widoku (viewportu) */
+    float: left;
+    background-size: cover;   /* Dopasowuje rozmiar obrazu tak, aby pokrywał całą szerokość i wysokość div */
+    background-position: center;  /* Centruje obraz w divie */
+    background-repeat: no-repeat; /* Zapobiega powtarzaniu się obrazu */
+}
+
+.main-text-container{
+    display: flex;
+    width: 502px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: var(--sds-size-icon-medium);
+    position: absolute;
+    left: 67px;
+    bottom: 400px;
+}
+
+.main-text1{
+    display: -webkit-box;
+    width: 489px;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    overflow: hidden;
+    color: #FFF;
+
+    text-overflow: ellipsis;
+    font-family: "Albert Sans";
+    font-size: 56px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 120%; /* 67.2px */
+}
+
+.main-text2{
+    color: #FFF; 
+    font-family: "Albert Sans";
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 150%; /* 27px */   
+    align-self: stretch;
+}
+
+.photo{
+    width:50%;
+    height:100%;
+    float: left;
+    display: flex;
+    background: #00012A;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    flex-shrink: 0;
+    flex-wrap: wrap;
+}
+
+.description{
+    width:50%;
+    height:100%;
+    float: left;
+    display: flex;
+    background: #00012A;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    flex-shrink: 0;
+    flex-wrap: wrap;
+}
+
+.photo2{
+    width:50%;
+    height:100%;
+    float: left;
+    display: flex;
+    color:#00012A;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    flex-shrink: 0;
+    flex-wrap: wrap;
+}
+
+.description2{
+    width:50%;
+    height:100%;
+    float: left;
+    display: flex;
+    
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    flex-shrink: 0;
+    flex-wrap: wrap;
+    color:#00012A;
+}
+.img1{
+    width: 100%;
+    height: auto;
+    flex-shrink: 0;
+    border-top-right-radius: 25px;
+    border-bottom-right-radius: 25px;
+    margin-right: 5%;
+}
+
+.img2{
+    width: 100%;
+    height: auto;
+    flex-shrink: 0;
+    border-top-left-radius: 25px;
+    border-bottom-left-radius: 25px;
+    margin-left: 0%;
+}
+.upper-text{
+    overflow: hidden;
+    color: #FFF;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    align-self: stretch;
+    text-overflow: ellipsis;
+    font-family: "Albert Sans";
+    font-size: 48px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 52px; /* 108.333% */
+}
+
+.lower-text{
+    overflow: hidden;
+    color: #FFF;
+    
+    flex-shrink: 0;
+    text-overflow: ellipsis;
+   
+    font-family: "Albert Sans";
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 25px; /* 125% */
+}
+
+.text-container{
+    display: flex;
+    height: 356px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    width:474px;
+    flex-shrink: 0;
+    align-self: stretch;
+}
+
+.sources{
+    width: 100%;
+    height:auto;
+    background: transparent;
+    padding-left: 10%;
+    padding-right: 10%;
+   color:white;
+   padding-top: 50px;
+   overflow: hidden;
+color: #FFF;
+
+/* text-overflow: ellipsis;
+white-space: nowrap; */
+font-family: "Albert Sans";
+font-size: 18px;
+font-style: normal;
+font-weight: 400;
+line-height: 25px; /* 125% */
+}
+
+.sources li {
+    padding-top: 5px;
+    list-style-type: none;
+    font-family: "Albert Sans";
+}
+
+
+
+.sources-wrapper{
+    width: 100%;
+    height:100vh;
+    background: url("/assets/img12.png");
+    opacity: 0.8;
+    display: flex;
+    /* padding: 100px 0px 80px 72px; */
+    align-items: center;
+    gap: var(--sds-size-space-200);
+    background-size: cover; /* Dopasowuje obraz do całej szerokości */
+    background-position: center; /* Centruje obraz */
+    background-repeat: no-repeat; /* Zapobiega powtarzaniu się obrazu */
+    
+    justify-content: center;
+}
+
+.sources-text{
+    
+    flex-shrink: 0;
+    overflow: hidden;
+    color: black;
+    text-overflow: ellipsis;
+    background: transparent;
+    font-family: "Albert Sans";
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 25px; /* 125% */
+}
+
+.footer {
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 40px 20px;
+    font-family: "Albert Sans";
+    background-color: #0e0a2b; /* Match background to the page */
+}
+
+.newsletter-holder {
+    text-align: left;
+    margin-bottom: 40px;
+    font-family: "Albert Sans";
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.newsletter{
+    width:1000px;
+}
+
+.newsletter label {
+    display: block;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.newsletter-input {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.newsletter-input input {
+    width: 70%;
+    padding: 15px;
+    border-radius: 50px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+}
+
+.newsletter-input button {
+    padding: 15px 30px;
+    margin-left: 10px;
+    border-radius: 50px;
+    border: 2px solid #ffffff;
+    background-color: transparent;
+    color: #ffffff;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.newsletter-input button:hover {
+    background-color: #ffffff;
+    color: #0e0a2b;
+}
+
+.newsletter p {
+    font-size: 12px;
+    color: #b3b3b3;
+    margin-top: 10px;
+}
+
+.newsletter a {
+    color: #b3b3b3;
+    text-decoration: none;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.footer-nav a {
+    margin: 0 15px;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+
+.footer-nav a:hover {
+    color: #b3b3b3;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background-color: #b3b3b3;
+    margin: 40px 0;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-links a {
+    margin: 0 15px;
+    color: #b3b3b3;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.footer-links a:hover {
+    color: #ffffff;
+}
+
+.footer-copyright {
+    font-size: 14px;
+    color: #b3b3b3;
+}
+
+.pricing-section {
+    max-width: 900px;
+    /* margin: 50px auto; */
+    /* padding: 20px; */
+    padding-top: 50px;
+    text-align: center;
+    font-family: "Albert Sans";
+    margin: auto;
+    
+}
+
+.pricing-section h1 {
+    font-size: 36px;
+    color: #1a1a44;
+}
+
+.pricing-buttons {
+    margin: 20px 0;
+}
+
+.active {
+    background-color: #1a1a44;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin: 0 10px;
+    border-radius: 50px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-right: 0;
+}
+
+.active2 {
+    background-color: #1a1a44;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin: 0 10px;
+    border-radius: 50px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.active3 {
+    background-color: #1a1a44;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin: 0 10px;
+    border-radius: 50px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.pricing-buttons .active {
+    background-color: #1a1a44;
+}
+
+.pricing-cards {
+    display: flex;
+    justify-content: space-between;
+    
+    align-items: center;
+    margin-top: 40px;
+    font-family: "Albert Sans";
+    height:310px;
+}
+
+.card {
+    background-color: #f0f0f5;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    height:230px;
+    width: 28%;
+    text-align: left;
+    display: flex;
+    flex-direction: column; /* Ustawienie kierunku kolumnowego */
+    justify-content: space-between;
+    align-items: left;
+    cursor: pointer;
+   margin-right: 20px;
+   margin-bottom: 25px;
+}
+
+.card h2 {
+    font-size: 24px;
+    color: #1a1a44;
+}
+
+.card .sessions {
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+.card .duration {
+    font-size: 16px;
+    color: #999;
+    margin: 10px 0;
+}
+
+.featured{
+    padding-top: 40px;
+    padding-bottom: 40px;
+    transition: 0.3s;
+}
+
+/* .card button {
+    background-color: #cfcfd4;
+    border: none;
+    color: #1a1a44;
+    padding: 10px;
+    width: 100%;
+    border-radius: 50px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: auto;
+} */
+
+.card.featured {
+    background-color: #1a1a44;
+    color: white;
+    
+}
+
+.card-footer{
+    width: 100%;
+    height:auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card-header{
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: right;
+    padding-right: 15px;
+}
+
+ .highlight {
+    
+    background-color: #0008A4;
+    padding: 5px 10px;
+    border-radius: 50px;
+    
+    margin-bottom: 10px;
+    font-style: italic;
+    width: auto;
+    color: #EEE;
+    float: right;
+    text-align: center;
+    font-family: "Albert Sans";
+    font-size: 10px;
+    font-style: italic;
+    font-weight: 800;
+    line-height: normal;
+    letter-spacing: 0.833px;
+}
+
+/* .card.featured button {
+    background-color: #fff;
+    color: #1a1a44;
+} */
+
+.info {
+    margin-top: 50px;
+    font-size: 16px;
+    color: #333;
+    font-family: "Albert Sans";
+}
+
+.features {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 50px;
+    text-align: left;
+    font-family: "Albert Sans";
+}
+
+.features h3 {
+    font-size: 18px;
+    color: #1a1a44;
+    margin-bottom: 10px;
+}
+
+.features ul {
+    list-style: none;
+    padding: 0;
+    font-size: 16px;
+    color: #666;
+}
+
+.features ul li {
+    margin-bottom: 10px;
+}
+
+.cta {
+    margin-top: 50px;
+}
+
+.cta-button {
+    background-color: #1a1a44;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 50px;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+
+.switch {
+    display: flex;
+    background-color: #E0E0E0; /* Kolor tła przycisków */
+    border-radius: 50px; /* Zaokrąglenie całego switcha */
+    padding: 5px; /* Margines wewnętrzny wokół przycisków */
+    width: fit-content;
+    margin: 0 auto; /* Wyśrodkowanie switcha */
+}
+
+.option {
+    background-color: transparent;
+    border: none;
+    padding: 10px 20px;
+    font-size: 18px;
+    font-weight: 300;
+    color: #888888; /* Kolor tekstu dla nieaktywnych opcji */
+    cursor: pointer;
+    border-radius: 50px; /* Zaokrąglenie każdego przycisku */
+    transition: all 0.3s ease;
+    font-family: 'Albert Sans';
+}
+
+.option.active {
+    background-color: #080839; /* Kolor tła dla aktywnej opcji */
+    color: #FFF; /* Kolor tekstu dla aktywnej opcji */
+}
+
+.option:not(.active):hover {
+    color: #555555; /* Kolor tekstu dla opcji podczas najechania myszką */
+}
+
+.cena{
+    color: #A2A2A8;
+    font-family: "Albert Sans";
+    font-size: 36px;
+    font-style: normal;
+    font-weight: 800;
+    line-height: 46px; /* 127.778% */
+}
+
+.cena2{
+    color: #A2A2A8;
+    font-family: "Albert Sans";
+    font-size: 17px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    padding-bottom: 8px;
+}
+
+.cena3{
+    color: #EEE;
+    font-family: "Albert Sans";
+    font-size: 36px;
+    font-style: normal;
+    font-weight: 800;
+    line-height: 46px; /* 127.778% */
+}
+.cena4{
+    color: #EEE;
+    font-family: "Albert Sans";
+    font-size: 17px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    padding-bottom: 8px;
+}
+
+.cena-holder{
+    width: 180px;
+    height: 46px;
+    display: flex;
+    align-items: flex-end;
+        /* justify-content: center;
+        align-items: center ; */
+}
+
+.no-active-button-text{
+    color: #EEE;
+
+    text-align: center;
+    font-family: "Albert Sans";
+    font-size: 15px;
+    font-style: italic;
+    font-weight: 800;
+    line-height: normal;
+}
+
+.no-active-button{
+    display: flex;
+    width: 207px;
+    height: 45px;
+    padding: 13px 60px 14px 60px;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+    border-radius: 6px;
+    border: none;
+    background: #A2A2A8;
+    cursor: pointer;
+}
+
+.active-button-text{
+    color: #EEE;
+
+    text-align: center;
+    font-family: "Albert Sans";
+    font-size: 15px;
+    font-style: italic;
+    font-weight: 800;
+    line-height: normal;
+}
+
+.active-button{
+    display: flex;
+    width: 207px;
+    height: 45px;
+    padding: 13px 60px 14px 60px;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+    border-radius: 6px;
+    background: #0008A4;
+    cursor: pointer;
+    border: none;
+    align-items: center;
+}
+
+
+.faq-section {
+    width: 100%;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    font-family: 'Albert Sans';
+    
+  }
+  
+  h1 {
+    font-size: 36px;
+    font-weight: 600;
+    color: #0A0A33;
+  }
+  
+  .faq-description {
+    font-size: 14px;
+    font-weight: 400;
+    color: #757575;
+    margin-bottom: 30px;
+  }
+  
+  .faq-item {
+    margin-bottom: 10px;
+  }
+  
+  .faq-question {
+    width: 800px;
+    background-color: #F2F2F2;
+    border: none;
+    font-size: 16px;
+    padding: 15px;
+    text-align: left;
+    cursor: pointer;
+    color: #0A0A33;
+    font-weight: 500;
+    border-radius: 8px;
+    font-family:"Albert Sans";
+    
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  .more-button {
+    background-color: #080839;
+    color: #FFF;
+    border: none;
+    padding: 12px 25px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: 0.5s ease;
+    margin-bottom: 30px;
+  }
+  
+  .more-button:hover {
+    background-color: #0f0f68;
+  }
+
+  .faq-img{
+    
+  }
+
+  .menu-container{
+    width: 150px;
+    height: 180px;
+    position: fixed;
+    top:55px;
+    right:2%;
+    background-color: #00012A;
+    color: white;
+    transition: 0.35s;
+    border-bottom-left-radius: 10px ;
+    border-bottom-right-radius: 10px;
+  }
+
+  .menu-row{
+    height:30px;
+    width:100%;
+    padding-left: 10px;
+  }
+
+  .row-label{
+    font-family: "Albert Sans";
+    font-size: 16px;
+    color: white;
+    cursor: pointer;
+  }
+
+  .row-button{
+    display: flex;
+    width: 86%;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    background-color: transparent;
+    align-items: center;
+    gap: 20px;
+    padding-left: 35px;
+    padding-right: 35px;
+    border-radius: 8px;
+    height:70%;
+    cursor: pointer;
+    border: 1px solid #FFF;
+    color: #fff;
+    opacity: var(--sds-size-stroke-border);
+    text-align: center;
+    font-family: 'Albert Sans';
+  }
+
+
+  
+    .kontakt-text{
+        font-size: 40px;
+        text-align: center;
+        padding-top: 50px;
+        font-family: 'Albert Sans';
+        padding-bottom: 50px;
+    }
+
+    .contact-option1{
+        width:300px;
+        height:280px;
+        
+        margin-right: 4%;
+        float: left;
+        text-align: center;
+        background-color: #000346;
+        color: white;
+        border-radius: 2px;
+        margin-top: 100px;
+        box-shadow: 0.8 0.5;
+    }
+
+    .contact-option2{
+        width:300px;
+        height:280px;
+        margin-left: 4%;
+        
+        float: left;
+        text-align: center;
+        background-color: #000346;
+        color: white;
+        border-radius: 2px;
+        margin-top: 100px;
+    }
+
+    .contact-option-header-text{
+        font-size: 26px;
+        color: white;
+        padding-top: 30px;
+        font-family: 'Albert Sans';
+    }
+
+    .contact-option-header-text2{
+        font-size: 26px;
+        color: white;
+        padding-top: 40px;
+        font-family: 'Albert Sans';
+        font-weight: 600;
+    }
+
+
+    .contact-option-image{
+        padding-top: 20px;
+        width: 65px;
+        height: 65px;
+    }
+
+    .contact-option-container{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .tile {
+        display: flex;
+    justify-content: space-between; /* Oddziela tekst i strzałkę */
+    align-items: center; /* Wyśrodkowuje elementy w pionie */
+    
+    padding: 10px 20px;
+    
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+
+
+
+    width: 800px;
+    background-color: #F2F2F2;
+    border: none;
+    font-size: 16px;
+    padding: 15px;
+    
+    cursor: pointer;
+    color: #0A0A33;
+    font-weight: 500;
+    border-radius: 8px;
+    font-family:"Albert Sans";
+    margin-bottom: 15px;
+    
+    }
+
+    .tile-ans{
+        width:100%;
+        font-size: 14px;
+        padding: 10px 20px;
+        margin-top: -15px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        width: 800px;
+        background-color: #F2F2F2;
+        border: none;
+        font-size: 16px;
+        padding: 15px;
+        text-align: left;
+        cursor: pointer;
+        color: #0A0A33;
+        font-weight: 500;
+        border-bottom-left-radius: 8px ;
+        border-bottom-right-radius: 8px ;
+        font-family:"Albert Sans";
+        margin-bottom: 15px;
+        transition: 0.7s ease;
+    }
+    
+    .arrow {
+        font-size: 12px; /* Rozmiar strzałki */
+        transform: translateY(1px); /* Lekka korekta pionowego położenia */
+        align-self: right;
+    }
+
+  
+
+
+    @media (max-width: 1300px) {
+        
+        .contact-option1{
+            width:300px;
+            height:280px;
+            margin-left: auto;
+            margin-right: 4%;
+            float: left;
+            text-align: center;
+            background-color: #000346;
+            color: white;
+            border-radius: 2px;
+            margin-top: 100px;
+        }
+    
+        .contact-option2{
+            width:300px;
+            height:280px;
+            margin-left: 4%;
+            margin-right: auto;
+            float: left;
+            text-align: center;
+            background-color: #000346;
+            color: white;
+            border-radius: 2px;
+            margin-top: 100px;
+        }
+    
+        /* .contact-option-header-text{
+            font-size: 20px;
+            color: white;
+            padding-top: 15px;
+            font-family: 'Albert Sans';
+        }
+    
+        .contact-option-header-text2{
+            font-size: 22px;
+            color: white;
+            padding-top: 10px;
+            font-family: 'Albert Sans';
+            font-weight: 600;
+            padding-bottom: 20px;
+        } */
+    
+    
+        .contact-option-image{
+            padding-top: 20px;
+            width: 65px;
+            height: 65px;
+        }
+    
+
+    }
+
+
+
+
+
+
+
+
+@media (max-width: 1000px) {
+    .upper-text{
+        overflow: hidden;
+        color: #FFF;
+        /* display: -webkit-box;
+        -webkit-box-orient: vertical;
+        -webkit-line-clamp: 3; */
+        /* align-self: stretch;
+        text-overflow: ellipsis; */
+        font-family: "Albert Sans";
+        font-size: 28px;
+        font-style: normal;
+        font-weight: 600;
+        line-height: 52px; /* 108.333% */
+        overflow-wrap: normal;
+    }
+    
+    .lower-text{
+        /* overflow: hidden; */
+        color: #FFF;
+        
+        flex-shrink: 0;
+        /* text-overflow: ellipsis; */
+       
+        font-family: "Albert Sans";
+        font-size: 14px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 25px; /* 125% */
+        overflow-wrap: normal;
+    }
+
+    .text-container{
+        display: flex;
+        height: 100%;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 20px;
+        width:80%;
+        flex-shrink: 0;
+        align-self: stretch;
+        padding-left: 10%;
+        padding-right: 10%;
+    }
+
+    .main2{
+        width: 100%;
+        
+        height: 50vh;            /* Ustawia wysokość na 100% wysokości widoku (viewportu) */
+        float: left;
+        background-size: cover;   /* Dopasowuje rozmiar obrazu tak, aby pokrywał całą szerokość i wysokość div */
+        background-position: center;  /* Centruje obraz w divie */
+        background-repeat: no-repeat; /* Zapobiega powtarzaniu się obrazu */
+    }
+
+    .main3{
+        width: 100%;
+        
+        height: 50vh;            /* Ustawia wysokość na 100% wysokości widoku (viewportu) */
+        float: left;
+        background-size: cover;   /* Dopasowuje rozmiar obrazu tak, aby pokrywał całą szerokość i wysokość div */
+        background-position: center;  /* Centruje obraz w divie */
+        background-repeat: no-repeat; /* Zapobiega powtarzaniu się obrazu */
+    }
+}
+
+
+@media (max-width: 850px) {
+    .pricing-cards {
+        display: flex;
+        flex-direction: column; /* Ustawia karty pod sobą */
+        align-items: center; /* Wyśrodkowuje karty */
+        width: 100%; /* Kontener zajmuje całą szerokość */
+        
+        
+        justify-content: center;
+        
+    }
+
+    .sources li{
+        font-size: 8px;
+    }
+    li{
+        font-size: 12px;
+    }
+
+    .sources{
+        padding-left: 5%;
+    }
+
+    .footer{
+        display: none;
+    }
+
+    .pricing-section{
+        width: 100%;
+    }
+    
+    .card {
+        width: 70%; /* Karta zajmuje 70% szerokości ekranu */
+        
+        box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1); /* Dodaj efekt cienia dla kart */
+        transition: transform 0.2s ease-in-out; /* Efekt powiększenia przy najechaniu */
+        margin: 0;
+        margin-bottom: 40px;
+    }
+
+    .featured{
+        padding: 20px;
+        margin-right: 0;;
+    }
+
+    .info{
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+    
+    .card:hover {
+        transform: scale(1.05); /* Powiększa kartę przy najechaniu myszką */
+    }
+    
+    .cena-holder, .duration {
+        text-align: left; /* Wyrównuje tekst do lewej, można dostosować */
+    }
+    
+    .card-footer {
+        display: flex;
+        justify-content: center; /* Wyśrodkowuje przycisk */
+    }
+    
+    .pricing-section h1 {
+        font-size: 36px;
+        color: #1a1a44;
+    }
+    
+    .pricing-buttons {
+        margin: 20px 0;
+    }
+    
+    .active {
+        background-color: #1a1a44;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        margin: 0 10px;
+        border-radius: 50px;
+        cursor: pointer;
+        font-size: 16px;
+    }
+    
+    .pricing-buttons .active {
+        background-color: #1a1a44;
+    }
+    
+    .pricing-cards {
+        
+        margin-top: 40px;
+        font-family: "Albert Sans";
+        height:auto;
+        width: 100%;
+        float: left;
+        width: 100%;
+        display: flex;
+        align-items: center;
+    }
+    
+
+    .included{
+        width: 100%;
+        padding-left: 20px;
+    }
+    .extras{
+        width: 100%;
+        padding-left: 20px;
+    }
+
+    
+
+    .features {
+        display: flex;
+        align-items: center;
+        margin-top: 50px;
+        text-align: left;
+        font-family: "Albert Sans";
+    }
+    /* .card {
+        background-color: #f0f0f5;
+        padding: 20px;
+        border-radius: 20px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        height:230px;
+        width: 70%;
+        text-align: left;
+        display: flex;
+        flex-direction: column; 
+        justify-content: space-between;
+        align-items: left;
+        cursor: pointer;
+    } */
+    
+    .card h2 {
+        font-size: 24px;
+        color: #1a1a44;
+    }
+    
+    .card .sessions {
+        font-size: 18px;
+        margin-top: 10px;
+    }
+    
+    .card .duration {
+        font-size: 16px;
+        color: #999;
+        margin: 10px 0;
+    }
+    
+    .featured{
+        padding-top: 40px;
+        padding-bottom: 40px;
+        transition: 0.3s;
+    }
+
+    .no-active-button{
+        display: flex;
+        width: 80%;
+        height: 45px;
+        padding: 13px 30px 14px 30px;
+        justify-content: center;
+        align-items: center;
+        flex-shrink: 0;
+        border-radius: 6px;
+        border: none;
+        background: #A2A2A8;
+        cursor: pointer;
+    }
+    
+    
+    .active-button{
+        display: flex;
+        width: 80%;
+        height: 45px;
+        padding: 13px 30px 14px 30px;
+        justify-content: center;
+        align-items: center;
+        flex-shrink: 0;
+        border-radius: 6px;
+        background: #0008A4;
+        cursor: pointer;
+        border: none;
+        align-items: center;
+    }
+
+    .cena{
+        font-size: 26px;
+    }
+
+    .tile {
+        display: flex;
+    justify-content: space-between; /* Oddziela tekst i strzałkę */
+    align-items: center; /* Wyśrodkowuje elementy w pionie */
+    
+    padding: 10px 20px;
+    
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+
+
+
+    width: 80%;
+    background-color: #F2F2F2;
+    border: none;
+    font-size: 16px;
+    padding: 15px;
+    
+    cursor: pointer;
+    color: #0A0A33;
+    font-weight: 500;
+    border-radius: 8px;
+    font-family:"Albert Sans";
+    margin-bottom: 15px;
+    
+    }
+
+    .tile-ans{
+        width:100%;
+        font-size: 14px;
+        padding: 10px 20px;
+        margin-top: -15px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        width: 80%;
+        background-color: #F2F2F2;
+        border: none;
+        font-size: 16px;
+        padding: 15px;
+        text-align: left;
+        cursor: pointer;
+        color: #0A0A33;
+        font-weight: 500;
+        border-bottom-left-radius: 8px ;
+        border-bottom-right-radius: 8px ;
+        font-family:"Albert Sans";
+        margin-bottom: 15px;
+        transition: 0.7s ease;
+    }
+
+
+}
+
+
+
+@media (max-width: 700px) {
+
+
+    /* .img1, .img2{
+        
+
+        border-top-left-radius: 25px;
+        border-top-right-radius: 25px;
+        border-bottom-left-radius: 25px;
+        border-bottom-right-radius:25px ;
+    } */
+    .img1{
+        width: 100%;
+        height: auto;
+        flex-shrink: 0;
+        border-top-left-radius: 25px;
+        border-top-right-radius: 25px;
+        border-bottom-left-radius: 25px;
+        border-bottom-right-radius:25px ;
+        
+        margin-right: 0%;
+    }
+
+    .img2{
+        width: 100%;
+        height: auto;
+        flex-shrink: 0;
+        border-top-left-radius: 25px;
+        border-top-right-radius: 25px;
+        border-bottom-left-radius: 25px;
+        border-bottom-right-radius:25px ;
+        
+        margin-right: 0%;
+    }
+   
+
+     .upper-text{
+        overflow: hidden;
+        color: #FFF;
+         display: -webkit-box;
+        -webkit-box-orient: vertical;
+        -webkit-line-clamp: 3; 
+         align-self: stretch;
+        text-overflow: ellipsis; 
+        font-family: "Albert Sans";
+        font-size: 26px;
+        font-style: normal;
+        font-weight: 600;
+        line-height: 36px; 
+        overflow-wrap: normal;
+    } 
+    
+    .lower-text{
+        
+        color: #FFF;
+        
+        flex-shrink: 0;
+        text-overflow: ellipsis;
+       
+        font-family: "Albert Sans";
+        font-size: 14px;
+        font-style: normal;
+        font-weight: 300;
+        line-height: auto;  
+        overflow-wrap: normal;
+    }
+
+    .text-container{
+        display: flex;
+        height: 100%;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        width:80%;
+        flex-shrink: 0;
+        align-self: stretch;
+        margin-top: 6%;
+        padding-left: 10%;
+        padding-right: 10%;
+    }
+
+    .main2{
+        display: flex;
+        flex-direction: column; 
+        align-items: center;
+        justify-content: center;
+        gap: 20px;
+        height: auto;
+        background-color: white;
+        padding-bottom: 100px;
+        
+    }
+    .main3{
+        display: flex;
+        flex-direction: column; 
+        align-items: center;
+        justify-content: center;
+        gap: 20px;
+        height: auto;
+        background-color: #00012A;
+        padding-bottom: 100px;
+    }
+
+    .main-text-container{
+        width: 75%;
+    }
+
+    .nav-links{
+        display: none;
+    }
+
+    /* .switch{
+        width: 260px;
+        display: flex;
+        justify-content: center;
+    }
+    .option{
+        width:80px;
+        margin-right: 0;
+        padding-left: 25px;
+        margin-left:0px;
+        padding-right: 0px;
+        font-size: 14px;
+        text-align: center;
+    }
+
+    .active{
+        display: flex;
+        align-items: center;
+        text-align: center;
+        padding: 0 0 0 0px;
+        margin: 0 0 0 0;
+    } */
+
+    .active2{
+        display: flex;
+        background-color: #00012A;
+        align-items: center;
+        text-align: center;
+        padding: 0 0 0 22px;
+        margin: 0 0 0 0;
+    }
+
+
+    .active3{
+        display: flex;
+        align-items: center;
+        text-align: center;
+        padding: 0 0 0 10px;
+        margin: 0 0 0 0;
+    }
+
+    
+
+    .photo{
+        width: 90%;
+        height: auto;
+        order: 2;
+        padding: 2% 2% 2% 2%;
+        
+    }
+    .description{
+        width: 100%;
+        height: auto;
+        order: 1;
+        padding-bottom: 20px;
+    }
+    .photo2{
+        width: 90%;
+        height: auto;
+        order: 2;
+        padding: 2% 2% 2% 2%;
+        
+    }
+    .description2{
+        width: 100%;
+        height: auto;
+        order: 1;
+        padding-bottom: 20px;
+    }
+
+    
+
+    .menu{
+        position: absolute;
+        top: 12px;
+        right:5%;
+        display: block;
+        cursor: pointer;
+    }
+
+    .main-text1{
+    display: -webkit-box;
+    width: 100%;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    overflow: hidden;
+    color: #FFF;
+
+    text-overflow: ellipsis;
+    font-family: "Albert Sans";
+    font-size: 42px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 100%; /* 67.2px */
+}
+
+.main-text2{
+    color: #FFF; 
+    font-family: "Albert Sans";
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 150%; /* 27px */   
+    align-self: stretch;
+}
+
+.main-text-container{
+    display: flex;
+    width: 80%;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: var(--sds-size-icon-medium);
+    position: absolute;
+    left: 3%;
+    bottom: 50%;
+}
+
+
+
+.header{
+    width: 100vw;
+    box-sizing: border-box;
+    
+}
+
+    
+
+
+
+}
+
+@media (max-width: 650px) {
+
+    .kontakt-text{
+        font-size: 32px;
+        text-align: center;
+        padding-top: 50px;
+        font-family: 'Albert Sans';
+        padding-bottom: 0px;
+        margin-top: 50px;
+    }
+
+    .contact-option1{
+        width:300px;
+        height:280px;
+        
+        margin: 0;
+        float: left;
+        text-align: center;
+        background-color: #000346;
+        color: white;
+        border-radius: 2px;
+        margin-top: 20px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1), 0 1px 3px rgba(0, 0, 0, 0.08);
+    }
+
+    .contact-option2{
+        width:300px;
+        height:280px;
+        
+        margin: 0;
+        float: left;
+        text-align: center;
+        background-color: #000346;
+        color: white;
+        border-radius: 2px;
+        margin-top: 60px;
+        margin-bottom: 40px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1), 0 1px 3px rgba(0, 0, 0, 0.08);
+
+    }
+
+    .contact-option-header-text{
+        font-size: 26px;
+        color: white;
+        padding-top: 30px;
+        font-family: 'Albert Sans';
+    }
+
+    .contact-option-header-text2{
+        font-size: 26px;
+        color: white;
+        padding-top: 40px;
+        font-family: 'Albert Sans';
+        font-weight: 600;
+    }
+
+
+    .contact-option-image{
+        padding-top: 20px;
+        width: 65px;
+        height: 65px;
+    }
+
+    .contact-option-container{
+        display: flex;
+        
+        flex-direction: column;
+    }
+
+}
+
+.main3:nth-child(2) {
+    flex-direction: row-reverse;
+  }
+
+  @media (max-width: 550px) {
+
+    .main-text-container{
+        display: flex;
+        width: 90%;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start;
+        gap: var(--sds-size-icon-medium);
+        position: absolute;
+        left: 3%;
+        bottom: 50%;
+        
+    }
+
+    .main-text1{
+        font-size: 30px;
+    }
+  }

@@ -18,7 +18,7 @@ export class AppComponent {
     }
   }
 
-  selectedOption: string = 'karnet'; // Domyślnie ustawiona opcja
+  selectedOption: string = 'karnet'; 
 
   selectOption(option: string){
     this.selectedOption = option;

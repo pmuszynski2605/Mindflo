@@ -69,7 +69,7 @@ body, html {
     font-size: 12px;
     font-style: normal;
     font-weight: 400;
-    line-height: 160%; /* 19.2px */
+    line-height: 160%; 
     cursor: pointer;
 
 }
@@ -110,31 +110,31 @@ body, html {
 .main{
     width: 100%;
     background: url('/assets/img11.png');
-    height: 100vh;            /* Ustawia wysokość na 100% wysokości widoku (viewportu) */
+    height: 100vh;            
     
-    background-size: cover;   /* Dopasowuje rozmiar obrazu tak, aby pokrywał całą szerokość i wysokość div */
-    background-position: center;  /* Centruje obraz w divie */
-    background-repeat: no-repeat; /* Zapobiega powtarzaniu się obrazu */
+    background-size: cover;   
+    background-position: center;  
+    background-repeat: no-repeat; 
     margin-bottom: -10px;
 }
 
 .main2{
     width: 100%;
     
-    height: 100vh;            /* Ustawia wysokość na 100% wysokości widoku (viewportu) */
+    height: 100vh;            
     float: left;
-    background-size: cover;   /* Dopasowuje rozmiar obrazu tak, aby pokrywał całą szerokość i wysokość div */
-    background-position: center;  /* Centruje obraz w divie */
-    background-repeat: no-repeat; /* Zapobiega powtarzaniu się obrazu */
+    background-size: cover;   
+    background-position: center;  
+    background-repeat: no-repeat; 
 }
 .main3{
     width: 100%;
     
-    height: 100vh;            /* Ustawia wysokość na 100% wysokości widoku (viewportu) */
+    height: 100vh;           
     float: left;
-    background-size: cover;   /* Dopasowuje rozmiar obrazu tak, aby pokrywał całą szerokość i wysokość div */
-    background-position: center;  /* Centruje obraz w divie */
-    background-repeat: no-repeat; /* Zapobiega powtarzaniu się obrazu */
+    background-size: cover;   
+    background-position: center;  
+    background-repeat: no-repeat; 
 }
 
 .main-text-container{
@@ -162,7 +162,7 @@ body, html {
     font-size: 56px;
     font-style: normal;
     font-weight: 700;
-    line-height: 120%; /* 67.2px */
+    line-height: 120%; 
 }
 
 .main-text2{
@@ -171,7 +171,7 @@ body, html {
     font-size: 18px;
     font-style: normal;
     font-weight: 400;
-    line-height: 150%; /* 27px */   
+    line-height: 150%;  
     align-self: stretch;
 }
 
@@ -256,7 +256,7 @@ body, html {
     font-size: 48px;
     font-style: normal;
     font-weight: 600;
-    line-height: 52px; /* 108.333% */
+    line-height: 52px; 
 }
 
 .lower-text{
@@ -270,7 +270,7 @@ body, html {
     font-size: 20px;
     font-style: normal;
     font-weight: 400;
-    line-height: 25px; /* 125% */
+    line-height: 25px; 
 }
 
 .text-container{
@@ -301,7 +301,7 @@ font-family: "Albert Sans";
 font-size: 18px;
 font-style: normal;
 font-weight: 400;
-line-height: 25px; /* 125% */
+line-height: 25px; 
 }
 
 .sources li {
@@ -321,9 +321,9 @@ line-height: 25px; /* 125% */
     /* padding: 100px 0px 80px 72px; */
     align-items: center;
     gap: var(--sds-size-space-200);
-    background-size: cover; /* Dopasowuje obraz do całej szerokości */
-    background-position: center; /* Centruje obraz */
-    background-repeat: no-repeat; /* Zapobiega powtarzaniu się obrazu */
+    background-size: cover; 
+    background-position: center; 
+    background-repeat: no-repeat; 
     
     justify-content: center;
 }
@@ -339,7 +339,7 @@ line-height: 25px; /* 125% */
     font-size: 20px;
     font-style: normal;
     font-weight: 400;
-    line-height: 25px; /* 125% */
+    line-height: 25px; 
 }
 
 .footer {
@@ -347,7 +347,7 @@ line-height: 25px; /* 125% */
     margin: 0 auto;
     padding: 40px 20px;
     font-family: "Albert Sans";
-    background-color: #0e0a2b; /* Match background to the page */
+    background-color: #0e0a2b; 
 }
 
 .newsletter-holder {
@@ -541,7 +541,7 @@ hr {
     width: 28%;
     text-align: left;
     display: flex;
-    flex-direction: column; /* Ustawienie kierunku kolumnowego */
+    flex-direction: column; 
     justify-content: space-between;
     align-items: left;
     cursor: pointer;
@@ -679,11 +679,11 @@ hr {
 
 .switch {
     display: flex;
-    background-color: #E0E0E0; /* Kolor tła przycisków */
-    border-radius: 50px; /* Zaokrąglenie całego switcha */
-    padding: 5px; /* Margines wewnętrzny wokół przycisków */
+    background-color: #E0E0E0; 
+    border-radius: 50px; 
+    padding: 5px; 
     width: fit-content;
-    margin: 0 auto; /* Wyśrodkowanie switcha */
+    margin: 0 auto; 
 }
 
 .option {
@@ -692,20 +692,20 @@ hr {
     padding: 10px 20px;
     font-size: 18px;
     font-weight: 300;
-    color: #888888; /* Kolor tekstu dla nieaktywnych opcji */
+    color: #888888; 
     cursor: pointer;
-    border-radius: 50px; /* Zaokrąglenie każdego przycisku */
+    border-radius: 50px; 
     transition: all 0.3s ease;
     font-family: 'Albert Sans';
 }
 
 .option.active {
-    background-color: #080839; /* Kolor tła dla aktywnej opcji */
-    color: #FFF; /* Kolor tekstu dla aktywnej opcji */
+    background-color: #080839; 
+    color: #FFF; 
 }
 
 .option:not(.active):hover {
-    color: #555555; /* Kolor tekstu dla opcji podczas najechania myszką */
+    color: #555555; 
 }
 
 .cena{
@@ -714,7 +714,7 @@ hr {
     font-size: 36px;
     font-style: normal;
     font-weight: 800;
-    line-height: 46px; /* 127.778% */
+    line-height: 46px; 
 }
 
 .cena2{
@@ -733,7 +733,7 @@ hr {
     font-size: 36px;
     font-style: normal;
     font-weight: 800;
-    line-height: 46px; /* 127.778% */
+    line-height: 46px; 
 }
 .cena4{
     color: #EEE;
@@ -985,8 +985,8 @@ hr {
 
     .tile {
         display: flex;
-    justify-content: space-between; /* Oddziela tekst i strzałkę */
-    align-items: center; /* Wyśrodkowuje elementy w pionie */
+    justify-content: space-between; 
+    align-items: center; 
     
     padding: 10px 20px;
     
@@ -1032,8 +1032,8 @@ hr {
     }
     
     .arrow {
-        font-size: 12px; /* Rozmiar strzałki */
-        transform: translateY(1px); /* Lekka korekta pionowego położenia */
+        font-size: 12px; 
+        transform: translateY(1px); 
         align-self: right;
     }
 
@@ -1114,7 +1114,7 @@ hr {
         font-size: 28px;
         font-style: normal;
         font-weight: 600;
-        line-height: 52px; /* 108.333% */
+        line-height: 52px; 
         overflow-wrap: normal;
     }
     
@@ -1150,21 +1150,21 @@ hr {
     .main2{
         width: 100%;
         
-        height: 50vh;            /* Ustawia wysokość na 100% wysokości widoku (viewportu) */
+        height: 50vh;            
         float: left;
-        background-size: cover;   /* Dopasowuje rozmiar obrazu tak, aby pokrywał całą szerokość i wysokość div */
-        background-position: center;  /* Centruje obraz w divie */
-        background-repeat: no-repeat; /* Zapobiega powtarzaniu się obrazu */
+        background-size: cover;   
+        background-position: center;  
+        background-repeat: no-repeat;
     }
 
     .main3{
         width: 100%;
         
-        height: 50vh;            /* Ustawia wysokość na 100% wysokości widoku (viewportu) */
+        height: 50vh;            
         float: left;
-        background-size: cover;   /* Dopasowuje rozmiar obrazu tak, aby pokrywał całą szerokość i wysokość div */
-        background-position: center;  /* Centruje obraz w divie */
-        background-repeat: no-repeat; /* Zapobiega powtarzaniu się obrazu */
+        background-size: cover;   
+        background-position: center; 
+        background-repeat: no-repeat; 
     }
 }
 
@@ -1172,9 +1172,9 @@ hr {
 @media (max-width: 850px) {
     .pricing-cards {
         display: flex;
-        flex-direction: column; /* Ustawia karty pod sobą */
-        align-items: center; /* Wyśrodkowuje karty */
-        width: 100%; /* Kontener zajmuje całą szerokość */
+        flex-direction: column; 
+        align-items: center; 
+        width: 100%; 
         
         
         justify-content: center;
@@ -1201,10 +1201,10 @@ hr {
     }
     
     .card {
-        width: 70%; /* Karta zajmuje 70% szerokości ekranu */
+        width: 70%; 
         
-        box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1); /* Dodaj efekt cienia dla kart */
-        transition: transform 0.2s ease-in-out; /* Efekt powiększenia przy najechaniu */
+        box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1); 
+        transition: transform 0.2s ease-in-out; 
         margin: 0;
         margin-bottom: 40px;
     }
@@ -1220,16 +1220,16 @@ hr {
     }
     
     .card:hover {
-        transform: scale(1.05); /* Powiększa kartę przy najechaniu myszką */
+        transform: scale(1.05); 
     }
     
     .cena-holder, .duration {
-        text-align: left; /* Wyrównuje tekst do lewej, można dostosować */
+        text-align: left; 
     }
     
     .card-footer {
         display: flex;
-        justify-content: center; /* Wyśrodkowuje przycisk */
+        justify-content: center; 
     }
     
     .pricing-section h1 {
@@ -1360,8 +1360,8 @@ hr {
 
     .tile {
         display: flex;
-    justify-content: space-between; /* Oddziela tekst i strzałkę */
-    align-items: center; /* Wyśrodkowuje elementy w pionie */
+    justify-content: space-between; 
+    align-items: center; 
     
     padding: 10px 20px;
     
@@ -1616,7 +1616,7 @@ hr {
     font-size: 42px;
     font-style: normal;
     font-weight: 700;
-    line-height: 100%; /* 67.2px */
+    line-height: 100%; 
 }
 
 .main-text2{
@@ -1625,7 +1625,7 @@ hr {
     font-size: 16px;
     font-style: normal;
     font-weight: 400;
-    line-height: 150%; /* 27px */   
+    line-height: 150%;   
     align-self: stretch;
 }
 
